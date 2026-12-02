@@ -10,8 +10,9 @@
         "status": "ok"
       },
       "slow": {
-        "failures": 0,
-        "status": "ok"
+        "failures": 1,
+        "since": "2026-12-02T19:50:26Z",
+        "status": "problem"
       },
       "ssl": {
         "failures": 0,
